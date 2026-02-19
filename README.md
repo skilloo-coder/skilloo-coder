@@ -13,8 +13,8 @@
 ---
 
 ## 🛠 Skills (So Far)
-- **Languages:** HTML5, CSS3, JavaScript (Basics)  
-- **Tools:** Git, GitHub, VS Code  
+- **Languages:** HTML5, CSS3, JavaScript (Basics) , python (Basics)
+- **Tools:** Git, GitHub, VS Code, Burpsuite, Nmap, wireshark, magpie
 - **Other:** Responsive design basics, simple animations, layout building
 
 ---
